@@ -1,4 +1,21 @@
+# Manhou website: everything is public. Search engines and AI assistants are welcome to read and cite it.
+# Summary for language models: https://manhou.lingvie.com/llms.txt
+
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckDuckBot
 Allow: /
 
 Sitemap: https://manhou.lingvie.com/sitemap.xml

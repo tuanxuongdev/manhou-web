@@ -1,0 +1,136 @@
+# Manhou: full reference
+
+> Manhou is a free photo and video editor for Android phones. It has 87 looks, natural beauty retouch, makeup, hair colour, AI background and object removal that runs on the phone, ID and passport photos at true print size (116 sizes for 51 countries plus Schengen), 200+ templates and collages of 2 to 9 photos, and a video editor with music, text and effects that exports up to 4K. It needs no account, adds no watermark and is supported by ads.
+
+Last updated: 2026-12-18. Source: https://manhou.lingvie.com/ (summary: https://manhou.lingvie.com/llms.txt).
+
+## Key facts
+
+- Name: Manhou. An independent, personal project published under the Manhou brand (not a company).
+- Platform: Android phones, Android 8.0 or later, from Google Play: https://play.google.com/store/apps/details?id=app.manhou. There is no iPhone or web version.
+- Price: free. Supported by ads from Google AdMob (never shown while you edit). No account is needed and saved photos and videos carry no watermark.
+- Privacy: photos and videos are edited on the phone and never uploaded; the AI models (person matting, object removal) run on the device after a one-time download. The app sends anonymous crash reports and usage stats (Google Firebase) that can be turned off in Settings, and AdMob ad data; details: https://manhou.lingvie.com/en/privacy/.
+- Languages: Tiếng Việt, English, Bahasa Indonesia, ไทย, 日本語, 한국어, 繁體中文, Español, Português, Bahasa Melayu.
+- Photo editor: 87 looks (filters), adjust, crop, natural beauty retouch with 5 one-tap styles and 24 face sliders, 23 makeup looks, hair colour (on phones that can segment hair), AI background removal, blur and studio backdrops, AI object removal, stickers, frames and text.
+- ID and passport photos: 116 ID, passport, visa and licence sizes for 51 countries plus the Schengen area, with head and eye-line guides, background colours, a check of the head size and a true-size PDF print sheet (10×15 cm, 13×18 cm, A6, A5, A4, Letter). Print at 100 % (actual size). The issuing office always has the final say on its rules.
+- Templates and collage: 200+ photo templates and 314 collage layouts for 2 to 9 photos.
+- Video editor: trim and split clips, music, text, looks, effects and transitions; export at 720p, 1080p or 4K depending on the phone's memory (4 GB RAM: 720p; 6 GB: 1080p; 8 GB or more: 4K). HD ×2 photo and 4K video export can be unlocked for 24 hours with an optional rewarded ad; normal-quality export is always free.
+- Support: manhou@lingvie.com. Website: https://manhou.lingvie.com/
+
+## ID and passport photo sizes in Manhou, by country
+
+Width × height of the printed photo, then the background colours the app offers for it. Where a country publishes no
+official framing (many plain 3×4 photos), the app frames the photo the way photo studios do and says so. Some offices
+take the photo themselves at the counter (for example adult passports in Thailand, Malaysia, Mexico and Brazil); the
+sizes for those countries are for forms, children and renewals abroad.
+
+- Vietnam: ID photo 3×4 30×40 mm (white, light blue, blue, grey, red); ID photo 4×6 40×60 mm (white, light blue, blue, grey, red); ID photo 2×3 20×30 mm (white, light blue, blue, grey, red); VN passport 40×60 mm (white); Visa / forms 4×6 40×60 mm (white); ID card (CCCD) 30×40 mm (white); Residence card (TRC) 20×30 mm (white); Work permit 40×60 mm (white)
+- Indonesia: Photo 2×3 20×30 mm (white, light blue, blue, grey, red); Photo 3×4 (KTP, forms) 30×40 mm (white, light blue, blue, grey, red); Photo 4×6 40×60 mm (white, light blue, blue, grey, red); International driving permit 40×60 mm (blue, white); Visa 4×6 40×60 mm (white, light blue, blue, grey, red); Police certificate (SKCK) 40×60 mm (red)
+- Thailand: 1-inch photo 25×30 mm (white, light blue, blue, grey, red); 1.5-inch photo 30×40 mm (white, light blue, blue, grey, red); 2-inch photo 35×45 mm (white, light blue, blue, grey, red); Thai passport 35×45 mm (white); Thai visa 4×6 40×60 mm (white); Thai e-Visa 35×45 mm (white); Work permit 30×40 mm (white, light blue, blue, grey, red)
+- Malaysia: Malaysian passport 35×50 mm (white); Passport size, blue 35×50 mm (blue, white); Malaysia eVISA 35×50 mm (white)
+- Singapore: Passport 35×45 mm (white, grey); IC (NRIC) 35×45 mm (white, grey)
+- Philippines: Passport size 35×45 mm (white); Photo 2×2 2×2 in (51×51 mm) (white, light blue, blue, grey, red); Photo 1×1 1×1 in (25×25 mm) (white, light blue, blue, grey, red)
+- India: Passport 35×45 mm (white); OCI card 51×51 mm (grey, light blue); Visa 2×2 in (51×51 mm) (white, grey); PAN card 25×35 mm (white)
+- China: Passport 33×48 mm (white, light blue); Resident ID card 26×32 mm (white); China visa 33×48 mm (white); Residence permit 33×48 mm (white)
+- Japan: Japanese passport 35×45 mm (white, light blue, blue, grey, red); My Number card 35×45 mm (white, light blue, blue, grey, red); Japanese driving licence 24×30 mm (white, light blue, blue, grey, red); Japanese CV 3×4 30×40 mm (white, light blue, blue, grey, red); Japan visa, square 45×45 mm (white); Japan visa 35×45 mm (white); Residence card 30×40 mm (white, light blue, blue, grey, red)
+- Korea: Korean passport 35×45 mm (white); Korean ID card 35×45 mm (white, light blue, blue, grey, red); Korean driving licence 35×45 mm (white, light blue, blue, grey, red); Korean CV 3×4 30×40 mm (white, light blue, blue, grey, red); Korea visa 35×45 mm (white); International licence 35×45 mm (white, light blue, blue, grey, red)
+- Taiwan: Taiwan passport 35×45 mm (white); Taiwan ID card 35×45 mm (white); Taiwan 1-inch photo 28×35 mm (white, light blue, blue, grey, red); Resident card (ARC) 35×45 mm (white); Visa 35×45 mm (white)
+- Hong Kong: Hong Kong passport 40×50 mm (white); Visa / entry permit 40×50 mm (white)
+- United States: US passport / visa 2×2 in (51×51 mm) (white); Green card / USCIS 2×2 in (51×51 mm) (white, grey)
+- Canada: Passport 50×70 mm (white, grey); Visa / permits 35×45 mm (white, grey); PR card 50×70 mm (white)
+- United Kingdom: Passport 35×45 mm (grey); Driving licence 35×45 mm (grey)
+- Schengen / EU: Schengen visa 35×45 mm (grey, white)
+- Germany: Passport / ID card 35×45 mm (grey, white); Driving licence 35×45 mm (grey, white)
+- France: Passport / ID card 35×45 mm (grey, light blue)
+- Italy: Passport / ID card 35×45 mm (white, grey)
+- Netherlands: Passport / ID card 35×45 mm (grey, light blue, white)
+- Belgium: Passport / ID card 35×45 mm (white, grey)
+- Austria: Passport / ID card 35×45 mm (white, grey)
+- Switzerland: Passport / ID card 35×45 mm (grey, white)
+- Poland: Passport / ID card 35×45 mm (white); Driving licence 35×45 mm (white, grey)
+- Ireland: Passport / ID card 35×45 mm (white, grey); Visa 35×45 mm (white, grey)
+- Spain: DNI / Spanish passport 26×32 mm (white); Driving licence 26×32 mm (white, grey, light blue)
+- Australia: Passport 35×45 mm (white, grey); Citizenship 35×45 mm (grey, white)
+- New Zealand: Passport 35×45 mm (grey, white); Visa 35×45 mm (grey, white)
+- Brazil: Photo 3×4 30×40 mm (white, light blue, blue, grey, red); Photo 5×7 50×70 mm (white, light blue, blue, grey, red)
+- Mexico: Mexico, infantil size 25×30 mm (white, light blue, blue, grey, red); Mexico, passport size 35×45 mm (white, light blue, blue, grey, red); Visa 31×39 mm (white)
+- Argentina: Argentina 4×4 40×40 mm (white, light blue, blue, grey, red)
+- Colombia: Colombia 3×4 30×40 mm (white, blue)
+- Russia: International passport 35×45 mm (white); Internal passport 35×45 mm (white); Visa 35×45 mm (white, grey)
+- Türkiye: Passport / ID card 50×60 mm (white)
+- UAE: Passport / visa 35×45 mm (white)
+- Saudi Arabia: Passport / ID 4×6 40×60 mm (white)
+- Pakistan: Passport / visa 35×45 mm (white)
+- Bangladesh: Passport 45×55 mm (white); Visa 37×37 mm (white, light blue, blue, grey, red)
+- Nigeria: Passport 35×45 mm (white)
+- Egypt: Passport 40×60 mm (white)
+- Cambodia: Visa 35×45 mm (white, grey)
+- Laos: Visa 40×60 mm (white, light blue, blue, grey, red)
+- Myanmar: Visa 35×45 mm (white)
+- Finland: Passport / ID card 36×47 mm (grey, white, light blue)
+- Denmark: Passport 35×45 mm (grey, light blue, white); Driving licence 35×45 mm (grey, light blue)
+- Greece: Passport 40×60 mm (grey, white)
+- South Africa: Passport / ID card 35×45 mm (grey)
+- Algeria: Passport 35×45 mm (white)
+- Jamaica: Passport 35×45 mm (white, light blue, grey)
+- Trinidad and Tobago: Passport 31×41 mm (white, grey); Visa 35×45 mm (white, light blue, blue, grey, red)
+- Bolivia: Visa 40×40 mm (red)
+- Dominican Republic: Visa 4×5 40×50 mm (white); Visa 2×2 in 2×2 in (51×51 mm) (white)
+
+## Frequently asked questions
+
+### What is Manhou?
+
+Manhou is a free photo and video editor for Android phones. It has 87 looks, natural beauty retouch, makeup, hair colour, AI background and object removal that runs on the phone, ID and passport photos at true print size (116 sizes for 51 countries plus Schengen), 200+ templates and collages of 2 to 9 photos, and a video editor with music, text and effects that exports up to 4K. It needs no account, adds no watermark and is supported by ads.
+
+### What size is a passport photo, and can I make one at home?
+
+It depends on the country: US passports and visas use 2 × 2 inches (51 × 51 mm) on white, while the UK, the Schengen area and many others use 35 × 45 mm. In Manhou, pick your country and document, then take or choose a straight-on photo in even light: the app frames the head to that rule and saves a print sheet. Print it at 100 % (Actual size), and check the issuer’s current rules before you submit.
+
+### Is Manhou free? Does it add a watermark?
+
+It’s free. Photos and videos you save have no logo or watermark.
+
+### Which app makes ID photos at the right print size?
+
+Manhou has 116 ID, passport, visa and driving-licence photo sizes for 51 countries plus the Schengen area: pick or search your country, then the document. Each size shows head and eye-line guides; where no official measurement exists, the app says so and frames it the way photo studios do. Save the PDF sheet and print at 100% (Actual size) so each photo comes out true to size. Always check the requirements of the office you submit to.
+
+### Does background removal need internet?
+
+Only once: the person-matting model (about 36 MB) is downloaded the first time. After that, cut-outs run on your phone and nothing is uploaded.
+
+### Are my photos uploaded?
+
+No. Photos and videos are read from your library and saved back to it; every tool runs on the phone.
+
+### Do I have to give access to my whole library?
+
+No. Allow all photos, only some, or use your phone’s photo picker with no permission at all.
+
+### Is Manhou on iPhone?
+
+Manhou is on Android, from Google Play. There is no iPhone version yet.
+
+### Does it work on low-end phones?
+
+Yes. Manhou reads your phone’s memory on launch and sizes previews, AI processing and exports to match: with 4 GB of RAM it exports photos up to 8 MP and video at 720p, with 6 GB up to 24 MP and 1080p, with 8 GB or more up to 50 MP and 4K. Very large photos are scaled down on export, and the app tells you first.
+
+### White or blue background?
+
+It depends on the office. Many ID cards and passports take white; many other forms accept blue. Manhou does both, plus grey, red and any colour.
+
+### How big is a 3×4 photo?
+
+3×4 is 3 cm × 4 cm (30 × 40 mm); 4×6 is 4 cm × 6 cm. Manhou’s PDF sheet keeps those sizes when printed at 100%.
+
+### Can I retouch an ID photo?
+
+Yes, lightly. ID photo has Studio light (balances exposure and skin colour, tones down shine) and Light retouch (off by default); it never reshapes the face. If the office asks for an unedited photo, leave both off.
+
+### Background removal vs. background blur?
+
+Removal replaces the background with a colour or transparency; blur keeps it but softens it. Manhou does both.
+
+### Can I save a transparent PNG?
+
+Yes. Choose the clear background and save as PNG, for stickers or other designs.
