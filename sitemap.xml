@@ -642,7 +642,7 @@
   </url>
   <url>
     <loc>https://manhou.lingvie.com/huong-dan/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://manhou.lingvie.com/huong-dan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://manhou.lingvie.com/en/guides/"/>
@@ -873,5 +873,26 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="vi" href="https://manhou.lingvie.com/huong-dan/in-anh-the-dung-kich-thuoc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://manhou.lingvie.com/huong-dan/in-anh-the-dung-kich-thuoc/"/>
+  </url>
+  <url>
+    <loc>https://manhou.lingvie.com/huong-dan/anh-the-can-cuoc/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://manhou.lingvie.com/huong-dan/anh-the-can-cuoc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manhou.lingvie.com/huong-dan/anh-the-can-cuoc/"/>
+  </url>
+  <url>
+    <loc>https://manhou.lingvie.com/huong-dan/anh-the-ho-so-xin-viec/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://manhou.lingvie.com/huong-dan/anh-the-ho-so-xin-viec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manhou.lingvie.com/huong-dan/anh-the-ho-so-xin-viec/"/>
+  </url>
+  <url>
+    <loc>https://manhou.lingvie.com/huong-dan/anh-the-bang-lai-xe/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://manhou.lingvie.com/huong-dan/anh-the-bang-lai-xe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://manhou.lingvie.com/huong-dan/anh-the-bang-lai-xe/"/>
   </url>
 </urlset>
